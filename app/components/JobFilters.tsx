@@ -20,7 +20,7 @@ export default function JobFilters({
   onReset,
 }: JobFiltersProps) {
   return (
-    <section className="flex flex-col gap-3 sm:gap-4 rounded-2xl sm:rounded-3xl border border-white/10 bg-gradient-to-r from-black/50 to-slate-900/40 p-4 sm:p-6 shadow-lg shadow-black/20 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between animate-in fade-in duration-500">
+    <section className="flex flex-col gap-2.5 sm:gap-4 rounded-xl sm:rounded-3xl border border-white/10 bg-gradient-to-r from-black/50 to-slate-900/40 p-3 sm:p-6 shadow-lg shadow-black/20 backdrop-blur-md sm:flex-row sm:items-center sm:justify-between animate-in fade-in duration-500 overflow-x-hidden">
       <div className="flex flex-col gap-3 sm:gap-4 sm:flex-row sm:items-center w-full sm:w-auto">
         <div className="flex flex-col gap-2 w-full sm:w-auto">
           <label className="text-xs font-semibold tracking-wide text-white/60">
@@ -29,7 +29,7 @@ export default function JobFilters({
           <select
             value={selectedType}
             onChange={(event) => onTypeChange(event.target.value)}
-            className="cursor-pointer w-full sm:w-40 rounded-lg sm:rounded-xl border border-white/20 bg-gradient-to-b from-white/10 to-white/5 px-3 sm:px-4 py-2 text-xs sm:text-sm text-white outline-none transition-all duration-200 focus:border-white/40 focus:ring-2 focus:ring-indigo-500/40 backdrop-blur-sm"
+            className="cursor-pointer w-full sm:w-40 rounded-lg sm:rounded-xl border border-white/20 bg-gradient-to-b from-white/10 to-white/5 px-2 sm:px-4 py-1.5 sm:py-2 text-xs text-white outline-none transition-all duration-200 focus:border-white/40 focus:ring-2 focus:ring-indigo-500/40 backdrop-blur-sm"
           >
             <option value="">All</option>
             {types.map((type) => (
@@ -47,7 +47,7 @@ export default function JobFilters({
           <select
             value={selectedDepartment}
             onChange={(event) => onDepartmentChange(event.target.value)}
-            className="cursor-pointer w-full sm:w-48 rounded-lg sm:rounded-xl border border-white/20 bg-gradient-to-b from-white/10 to-white/5 px-3 sm:px-4 py-2 text-xs sm:text-sm text-white outline-none transition-all duration-200 focus:border-white/40 focus:ring-2 focus:ring-indigo-500/40 backdrop-blur-sm"
+            className="cursor-pointer w-full sm:w-48 rounded-lg sm:rounded-xl border border-white/20 bg-gradient-to-b from-white/10 to-white/5 px-2 sm:px-4 py-1.5 sm:py-2 text-xs text-white outline-none transition-all duration-200 focus:border-white/40 focus:ring-2 focus:ring-indigo-500/40 backdrop-blur-sm"
           >
             <option value="">All</option>
             {departments.map((dept) => (

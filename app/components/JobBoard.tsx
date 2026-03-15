@@ -34,7 +34,7 @@ export default function JobBoard() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-black via-slate-900 to-black text-white">
-      <main className="mx-auto flex w-full max-w-6xl flex-col gap-6 sm:gap-8 md:gap-10 px-4 py-6 sm:px-6 md:px-10 md:py-10">
+      <main className="mx-auto flex w-full max-w-6xl flex-col gap-4 sm:gap-8 md:gap-10 px-3 py-4 sm:px-6 md:px-10 md:py-10 overflow-x-hidden">
         <JobBoardHeader loading={loading} filteredJobsCount={filteredJobs.length} />
 
         <JobBoardError error={error} />

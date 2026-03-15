@@ -63,7 +63,7 @@ export default function JobBoardFilters({
         onReset={onReset}
       />
 
-      <section className="grid gap-6 md:grid-cols-2">   
+      <section className="grid gap-4 sm:gap-6 grid-cols-1 lg:grid-cols-2 overflow-x-hidden">   
         {loading && <JobBoardLoading />}
         {!loading && filteredJobs.length === 0 && <JobBoardEmpty />}
         {!loading && filteredJobs.length > 0 && (

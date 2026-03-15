@@ -9,7 +9,7 @@ type JobCardProps = {
 
 export default function JobCard({ job, onOpenDetails }: JobCardProps) {
   return (
-    <article className="group relative flex flex-col gap-3 sm:gap-4 rounded-xl sm:rounded-2xl border border-white/10 bg-white/[0.02] p-4 sm:p-6 md:p-8 mb-6 sm:mb-8 shadow-xl shadow-black/20 backdrop-blur-xl transition-all duration-300 hover:border-white/15 hover:shadow-black/30 hover:bg-white/[0.04] hover:scale-[1.02] animate-in fade-in duration-500">
+    <article className="group relative flex flex-col gap-2.5 sm:gap-4 rounded-lg sm:rounded-2xl border border-white/10 bg-white/[0.02] p-3 sm:p-6 md:p-8 mb-4 sm:mb-8 shadow-xl shadow-black/20 backdrop-blur-xl transition-all duration-300 hover:border-white/15 hover:shadow-black/30 hover:bg-white/[0.04] sm:hover:scale-[1.02] animate-in fade-in duration-500 overflow-hidden">
       <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 sm:gap-4">
         <div className="flex-1 min-w-0">
           <h3 className="text-base sm:text-lg font-semibold text-white truncate">{job.title}</h3>
@@ -28,7 +28,7 @@ export default function JobCard({ job, onOpenDetails }: JobCardProps) {
         <span className="text-xs font-medium text-white/50">{job.postedAt}</span>
         <button
           onClick={() => onOpenDetails(job)}
-          className="cursor-pointer rounded-full bg-gradient-to-r from-white/15 to-white/10 px-4 sm:px-5 py-2 text-xs sm:text-sm font-semibold text-white transition-all duration-200 hover:from-white/25 hover:to-white/15 hover:scale-105 focus:outline-none focus:ring-2 focus:ring-white/40 border border-white/10 whitespace-nowrap active:scale-95"
+          className="cursor-pointer rounded-full bg-gradient-to-r from-white/15 to-white/10 px-3 sm:px-5 py-1.5 sm:py-2 text-xs font-semibold text-white transition-all duration-200 hover:from-white/25 hover:to-white/15 sm:hover:scale-105 focus:outline-none focus:ring-2 focus:ring-white/40 border border-white/10 whitespace-nowrap active:scale-95"
         >
           View details
         </button>
